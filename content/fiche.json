@@ -1,0 +1,72 @@
+{
+  "vue": {
+    "aria": "Vue",
+    "devant": "Devant",
+    "dos": "Dos"
+  },
+  "coloris": "Coloris",
+  "tailles": "Tailles disponibles",
+  "guide": {
+    "bouton": "Guide des tailles",
+    "legende": "Mesures en centimètres",
+    "mesure": "Mesure (cm)",
+    "lignes": [
+      "Longueur",
+      "Largeur"
+    ],
+    "inconnu": "[—]",
+    "note": "Mesures du fabricant, à reprendre de son catalogue."
+  },
+  "prix": {
+    "taxe": "TTC",
+    "note": "Impression d'un emplacement comprise. Chaque emplacement en plus s'ajoute au prix."
+  },
+  "degressif": {
+    "titre": "Tarif dégressif",
+    "paliers": [
+      {
+        "quantite": "1 à 9 pièces",
+        "prix": "base"
+      },
+      {
+        "quantite": "10 à 49 pièces",
+        "prix": "[à confirmer]"
+      },
+      {
+        "quantite": "50 pièces et +",
+        "prix": "[à confirmer]"
+      }
+    ]
+  },
+  "actions": {
+    "devis": "Demander un devis pour ce produit",
+    "equipe": "Commander pour mon équipe"
+  },
+  "reperes": [
+    {
+      "valeur": "[X] jours ouvrés",
+      "libelle": "de fabrication"
+    },
+    {
+      "valeur": "[N] pays",
+      "libelle": "livrés en Europe"
+    },
+    {
+      "valeur": "1 pièce",
+      "libelle": "minimum de commande"
+    }
+  ],
+  "details": {
+    "titre": "Le produit en détail.",
+    "description": "Description",
+    "emplacements": "Emplacements d'impression",
+    "emplacementsNote": "Le devis précise le prix exact de chaque emplacement.",
+    "techniques": "Techniques disponibles",
+    "livraison": "Livraison et retours",
+    "livraisonTexte": "Fabrication en [X] jours ouvrés, puis livraison dans [N] pays d'Europe. Un produit personnalisé n'est pas repris, sauf défaut de fabrication : on le refait ou on vous rembourse."
+  },
+  "famille": {
+    "titre": "Dans la même famille.",
+    "autres": "Autres produits du catalogue."
+  }
+}

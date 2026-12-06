@@ -1,0 +1,30 @@
+{
+  "_note": "E-mails envoyés par /api/demande (@luxflow/email). La notification part à DEMANDES_DESTINATAIRE, l'accusé à la personne qui a écrit. Couleurs recopiées de theme/theme.css : un client de messagerie ne lit pas les jetons --lf-*.",
+  "origines": {
+    "contact": "Message",
+    "devis": "Demande de devis",
+    "nouveautes": "Inscription aux nouveautés"
+  },
+  "notification": {
+    "titre": "LuxPrint · {origine} — {qui}",
+    "apercu": "{origine} de {nom}",
+    "contactConnu": "Ce contact avait déjà écrit.",
+    "champs": { "origine": "Formulaire", "nom": "Nom", "email": "E-mail", "entreprise": "Entreprise", "sujet": "Sujet", "produit": "Produit" },
+    "message": "Message"
+  },
+  "accuse": {
+    "sujet": "Votre demande est bien arrivée",
+    "titre": "Votre demande est bien arrivée.",
+    "bonjour": "Bonjour {nom},",
+    "texte": "Merci de nous avoir écrit. On revient vers vous sous [X] heures ouvrées.",
+    "recap": "Ce que vous nous avez envoyé :",
+    "pied": "Vous recevez cet e-mail parce que vous avez rempli un formulaire sur le site LuxPrint. Pour nous répondre, répondez simplement à ce message."
+  },
+  "inscription": {
+    "sujet": "Votre inscription aux nouveautés LuxPrint",
+    "titre": "C'est noté.",
+    "texte": "Vous recevrez les nouveautés du catalogue LuxPrint, une fois par mois au plus. Pour vous désinscrire, répondez à ce message.",
+    "pied": "Vous recevez cet e-mail parce que cette adresse a été inscrite aux nouveautés sur le site LuxPrint."
+  },
+  "theme": { "fond": "#f7f8fa", "carte": "#ffffff", "texte": "#0a0d14", "attenue": "#6b7280", "bordure": "#e6e8ee", "accent": "#ff9d00", "surAccent": "#0a0d14" }
+}

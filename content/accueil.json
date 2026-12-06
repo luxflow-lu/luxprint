@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "description": "Tenues d'équipe, cadeaux clients, produits à vendre sur votre site : personnalisés à vos couleurs, fabriqués à la demande dès une pièce."
+  },
+  "hero": {
+    "surtitre": "Pour les entreprises",
+    "titre": "Vos produits personnalisés, à vos couleurs.",
+    "texte": "Tenues d'équipe, cadeaux clients, produits à vendre sur votre site : vous choisissez, on fabrique à la demande et on expédie.",
+    "actions": [
+      {
+        "label": "Voir le catalogue",
+        "href": "/catalogue"
+      },
+      {
+        "label": "Vendre sur mon site",
+        "href": "#integration"
+      }
+    ],
+    "points": [
+      "Dès une pièce, sans stock",
+      "Fabrication en [X] jours ouvrés",
+      "Livraison dans [N] pays d'Europe"
+    ],
+    "apercu": {
+      "produit": "Sweat à capuche molletonné",
+      "ref": "Gildan 18500 · Grand devant",
+      "statut": "Prêt à imprimer",
+      "marque": "MAISON LUMEN",
+      "monogramme": "LUMEN",
+      "coloris": "Coloris",
+      "boutique": "Boutique en ligne sur maison-lumen.fr",
+      "teintes": [
+        {
+          "nom": "Noir",
+          "teinte": "#16181d"
+        },
+        {
+          "nom": "Marine",
+          "teinte": "#1f2a44"
+        },
+        {
+          "nom": "Blanc",
+          "teinte": "#f4f4f2"
+        },
+        {
+          "nom": "Gris sport",
+          "teinte": "#b9bcc2"
+        },
+        {
+          "nom": "Sable",
+          "teinte": "#d9c7a7"
+        }
+      ],
+      "vitrine": [
+        {
+          "forme": "hoodie",
+          "teinte": "#1f2a44"
+        },
+        {
+          "forme": "mug",
+          "teinte": "#16181d"
+        },
+        {
+          "forme": "tote",
+          "teinte": "#e8dcc4"
+        }
+      ],
+      "aria": "Exemple : un sweat personnalisé au nom de Maison Lumen, une entreprise fictive"
+    }
+  },
+  "chiffres": {
+    "aria": "LuxPrint en chiffres",
+    "items": [
+      {
+        "value": "[N]",
+        "label": "produits personnalisables"
+      },
+      {
+        "value": "[N]",
+        "label": "pays livrés en Europe"
+      },
+      {
+        "value": "1",
+        "label": "pièce minimum"
+      },
+      {
+        "value": "[X] j",
+        "label": "de fabrication"
+      }
+    ]
+  },
+  "usages": {
+    "titre": "Trois usages, un seul catalogue.",
+    "texte": "Les mêmes produits, que vous commandiez pour vous ou que vous vendiez à vos clients.",
+    "items": [
+      {
+        "titre": "Équiper vos équipes",
+        "texte": "T-shirts, sweats et bonnets à votre logo, avec la taille de chacun dans une seule commande.",
+        "lien": {
+          "label": "Demander un devis d'équipe",
+          "href": "/catalogue#devis"
+        },
+        "visuels": [
+          {
+            "forme": "tee",
+            "teinte": "#16181d"
+          },
+          {
+            "forme": "hoodie",
+            "teinte": "#1f2a44"
+          },
+          {
+            "forme": "beanie",
+            "teinte": "#16181d"
+          }
+        ]
+      },
+      {
+        "titre": "Offrir à vos clients",
+        "texte": "Mugs, tote bags, affiches et stickers pour vos événements, vos kits d'arrivée ou vos cadeaux de fin d'année.",
+        "lien": {
+          "label": "Voir les accessoires",
+          "href": "/catalogue"
+        },
+        "visuels": [
+          {
+            "forme": "mug",
+            "teinte": "#f4f4f2"
+          },
+          {
+            "forme": "tote",
+            "teinte": "#e8dcc4"
+          },
+          {
+            "forme": "sticker",
+            "teinte": "#ff9d00"
+          }
+        ]
+      },
+      {
+        "titre": "Vendre vos produits",
+        "texte": "Une boutique sur votre site : vos clients achètent chez vous, on s'occupe de la fabrication et de l'envoi.",
+        "lien": {
+          "label": "Découvrir la boutique intégrée",
+          "href": "#integration"
+        },
+        "visuels": [
+          {
+            "forme": "hoodie",
+            "teinte": "#d9c7a7"
+          },
+          {
+            "forme": "framed",
+            "teinte": "#ffffff"
+          },
+          {
+            "forme": "phone",
+            "teinte": "#16181d"
+          }
+        ]
+      }
+    ]
+  },
+  "integration": {
+    "surtitre": "Boutique intégrée",
+    "titre": "Vendez vos produits sur votre propre site.",
+    "texte": "Choisissez vos créations, fixez vos prix, placez la boutique sur votre site. Vos clients commandent chez vous ; on encaisse, on fabrique, on expédie, et on vous reverse la différence.",
+    "points": [
+      {
+        "fort": "Site créé avec LuxFlow :",
+        "texte": "la boutique s'ajoute à vos couleurs."
+      },
+      {
+        "fort": "Autre site :",
+        "texte": "un code à coller, ou un lien vers votre page boutique."
+      },
+      {
+        "fort": "Aucun stock :",
+        "texte": "chaque pièce est fabriquée quand elle est vendue."
+      }
+    ],
+    "action": {
+      "label": "Parler de ma boutique",
+      "href": "/contact?sujet=boutique"
+    },
+    "demo": {
+      "aria": "Exemple de boutique intégrée sur le site d'une entreprise fictive",
+      "adresse": "maison-lumen.fr/boutique",
+      "nom": "Maison Lumen",
+      "sousTitre": "Cafés · Atelier · Boutique",
+      "titre": "La boutique de l'atelier",
+      "acheter": "Acheter",
+      "mention": "Paiement et livraison assurés par LuxPrint",
+      "produits": [
+        {
+          "nom": "Sweat de l'atelier",
+          "prix": "49,00 €",
+          "forme": "hoodie",
+          "teinte": "#1f2a44"
+        },
+        {
+          "nom": "Mug noir",
+          "prix": "19,00 €",
+          "forme": "mug",
+          "teinte": "#16181d"
+        },
+        {
+          "nom": "Tote bag",
+          "prix": "24,00 €",
+          "forme": "tote",
+          "teinte": "#e8dcc4"
+        }
+      ]
+    }
+  },
+  "etapes": {
+    "titre": "Quatre étapes, et c'est imprimé.",
+    "texte": "Pas de minimum de commande. Vous validez un aperçu avant la fabrication.",
+    "items": [
+      {
+        "title": "Choisissez le produit",
+        "description": "Textile, accessoires, affiches, papeterie : le catalogue, et d'autres modèles sur demande."
+      },
+      {
+        "title": "Envoyez votre visuel",
+        "description": "Votre logo ou votre image, l'emplacement voulu et les quantités. On vous renvoie un aperçu."
+      },
+      {
+        "title": "Validez le devis",
+        "description": "Votre visuel part en fabrication. Un seul exemplaire suffit."
+      },
+      {
+        "title": "On fabrique et on expédie",
+        "description": "Impression, emballage et envoi, avec un lien de suivi par e-mail."
+      }
+    ]
+  },
+  "selection": {
+    "titre": "Les modèles qu'on recommande.",
+    "texte": "Les plus déclinés du catalogue : le plus de tailles, le plus de coloris.",
+    "lien": {
+      "label": "Voir tout le catalogue",
+      "href": "/catalogue"
+    },
+    "produits": [
+      "t-shirt-coton-peigne",
+      "sweat-a-capuche-molletonne",
+      "sweat-oversize-molleton-epais",
+      "t-shirt-classique-100-coton",
+      "mug-noir-brillant",
+      "grand-tote-bag-avec-poche",
+      "affiche-encadree",
+      "stickers-decoupes-a-la-forme"
+    ]
+  },
+  "techniques": {
+    "titre": "La bonne technique pour chaque produit.",
+    "texte": "On choisit la technique adaptée au support et on valide le rendu avant la production.",
+    "items": [
+      {
+        "titre": "Impression directe (DTG)",
+        "texte": "L'encre est imprimée directement dans les fibres du textile. Parfait pour les visuels détaillés, les dégradés et les photos.",
+        "ideale": "T-shirts, sweats clairs"
+      },
+      {
+        "titre": "Impression DTF",
+        "texte": "Le visuel est imprimé sur un film, puis transféré à chaud. Des couleurs vives et nettes, y compris sur les tissus foncés.",
+        "ideale": "Textiles foncés, logos colorés"
+      },
+      {
+        "titre": "Broderie",
+        "texte": "Technique traditionnelle de haute qualité, idéale pour les logos et les tenues professionnelles.",
+        "ideale": "Casquettes, polos, sweats"
+      }
+    ],
+    "idealePour": "Idéale pour :",
+    "lien": {
+      "label": "Toutes les techniques",
+      "href": "/ressources#techniques"
+    }
+  },
+  "equipe": {
+    "titre": "Vos commandes d'équipe, sans tableur.",
+    "texte": "Tenues de staff, goodies d'événement, kits d'arrivée : envoyez votre logo une fois, indiquez les tailles par personne, on livre tout au même endroit, avec une seule facture.",
+    "actions": [
+      {
+        "label": "Demander un devis d'équipe",
+        "href": "/catalogue#devis"
+      },
+      {
+        "label": "Nous écrire",
+        "href": "/contact?sujet=devis"
+      }
+    ],
+    "exemple": {
+      "titre": "Commande d'équipe · Maison Lumen",
+      "statut": "Aperçu validé",
+      "colonnes": [
+        "Groupe",
+        "Taille",
+        "Pièces"
+      ],
+      "lignes": [
+        [
+          "Équipe salle",
+          "M",
+          "6"
+        ],
+        [
+          "Équipe cuisine",
+          "L",
+          "4"
+        ],
+        [
+          "Accueil",
+          "S",
+          "2"
+        ],
+        [
+          "Direction",
+          "XL",
+          "2"
+        ]
+      ],
+      "total": [
+        "Total",
+        "14 pièces"
+      ],
+      "aria": "Exemple de commande d'équipe pour une entreprise fictive"
+    }
+  },
+  "faq": {
+    "titre": "Questions fréquentes.",
+    "lien": {
+      "label": "Toutes les questions",
+      "href": "/faq"
+    },
+    "questions": [
+      "Y a-t-il un minimum de commande ?",
+      "Comment commander ?",
+      "Combien de temps prend la fabrication ?",
+      "Où livrez-vous ?",
+      "Comment fonctionne la boutique intégrée ?",
+      "Recevez-vous une facture avec TVA ?"
+    ]
+  },
+  "fin": {
+    "titre": "Prêt à créer vos produits ?",
+    "texte": "Choisissez un produit, envoyez votre logo, recevez votre devis. On imprime à la demande : vous ne gérez rien.",
+    "actions": [
+      {
+        "label": "Voir le catalogue",
+        "href": "/catalogue"
+      },
+      {
+        "label": "Demander un devis",
+        "href": "/catalogue#devis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "root": true,
+  "extends": [
+    "@luxflow/eslint-config/next"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "miseAJour": "Dernière mise à jour : [date]. Textes à faire valider par un professionnel du droit.",
+  "documentsAria": "Documents",
+  "documents": [
+    {
+      "route": "/mentions-legales", "label": "Mentions légales", "titre": "Mentions légales",
+      "description": "Éditeur, hébergeur et propriété intellectuelle du site LuxPrint.",
+      "sections": [
+        { "h": "Éditeur du site", "p": ["[Raison sociale], [forme juridique] au capital de [montant].", "Siège : [adresse].", "RCS [ville] [numéro] · TVA intracommunautaire [numéro].", "Directeur de la publication : [nom].", "Contact : {email}."] },
+        { "h": "Hébergement", "p": ["Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. [Adresse à vérifier au moment de la mise en ligne.]"] },
+        { "h": "Fabrication et expédition", "p": ["Les produits sont fabriqués à la demande et expédiés par notre partenaire d'impression [nom du partenaire]."] },
+        { "h": "Propriété intellectuelle", "p": ["Les contenus du site (textes, logo, interface) appartiennent à [raison sociale]. Les visuels envoyés par les clients restent leur propriété."] }
+      ]
+    },
+    {
+      "route": "/conditions", "label": "Conditions de vente", "titre": "Conditions générales de vente",
+      "description": "Les conditions de vente des produits personnalisés LuxPrint.",
+      "sections": [
+        { "h": "1. Objet", "p": ["Les présentes conditions régissent la vente de produits personnalisés par LuxPrint, aux particuliers et aux professionnels."] },
+        { "h": "2. Commande et contenu des visuels", "p": ["Le client garantit détenir les droits sur les visuels qu'il envoie. LuxPrint peut refuser un visuel contraire à la loi ou aux droits d'un tiers. [Règles de modération à préciser.]"] },
+        { "h": "3. Prix et paiement", "p": ["Les prix sont indiqués TTC ; la livraison est précisée dans le devis. [Moyens et conditions de paiement à préciser, dont celles des professionnels.]"] },
+        { "h": "4. Fabrication et livraison", "p": ["Fabrication en [X] jours ouvrés après validation du devis, puis livraison dans les [N] pays desservis. [Délais par pays et transporteurs.]"] },
+        { "h": "5. Droit de rétractation", "p": ["Les produits personnalisés selon les spécifications du client sont exclus du droit de rétractation. [Référence légale et formulation à faire valider.]"] },
+        { "h": "6. Défauts et réclamations", "p": ["En cas de défaut de fabrication ou d'erreur, le client nous écrit sous [X] jours avec une photo. Le produit est refait ou remboursé."] },
+        { "h": "7. Boutique intégrée", "p": ["Lorsqu'une entreprise vend des produits via la boutique intégrée, [préciser qui est le vendeur, l'encaissement, la facturation et le reversement]. [À faire valider par un comptable et un juriste.]"] }
+      ]
+    },
+    {
+      "route": "/confidentialite", "label": "Confidentialité", "titre": "Politique de confidentialité",
+      "description": "Les données que LuxPrint collecte, pourquoi, et vos droits.",
+      "sections": [
+        { "h": "Données collectées", "p": ["Les informations que vous nous envoyez par les formulaires : nom, e-mail, entreprise, message, et l'adresse e-mail laissée pour les nouveautés."] },
+        { "h": "Pourquoi", "p": ["Répondre à vos demandes, établir vos devis, traiter vos commandes et, si vous l'avez demandé, vous envoyer les nouveautés du catalogue."] },
+        { "h": "Avec qui", "p": ["Notre hébergeur, notre base de données et notre service d'envoi d'e-mails, uniquement pour ces finalités. [Liste nominative à compléter.]"] },
+        { "h": "Durée de conservation", "p": ["[Durées par type de données.]"] },
+        { "h": "Vos droits", "p": ["Accès, rectification, effacement, opposition, portabilité : écrivez à {email}. Vous pouvez aussi saisir l'autorité de protection des données de votre pays."] }
+      ]
+    },
+    {
+      "route": "/cookies", "label": "Cookies", "titre": "Cookies",
+      "description": "Les cookies utilisés par le site LuxPrint.",
+      "sections": [
+        { "h": "Ce qu'est un cookie", "p": ["Un petit fichier déposé sur votre appareil pour mémoriser des informations."] },
+        { "h": "Ceux qu'on utilise", "p": ["Aucun cookie de mesure d'audience ni de publicité. Le site ne dépose que ce qui est strictement nécessaire à son fonctionnement ; c'est pourquoi il ne vous demande pas votre accord."] },
+        { "h": "Si cela change", "p": ["Si une mesure d'audience avec cookies est ajoutée, un bandeau vous demandera votre accord avant tout dépôt, et cette page en donnera la liste et les durées."] }
+      ]
+    }
+  ]
+}

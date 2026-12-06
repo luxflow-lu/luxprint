@@ -1,0 +1,46 @@
+{
+  "meta": { "description": "Le catalogue LuxPrint : t-shirts, sweats, mugs, tote bags, affiches, stickers et coques, tous personnalisables dès une pièce." },
+  "ariane": "Catalogue",
+  "titre": "Catalogue.",
+  "texte": "Notre sélection de modèles, tous personnalisables dès une pièce. D'autres produits sont disponibles sur demande.",
+  "recherche": { "libelle": "Rechercher un produit", "exemple": "Rechercher : hoodie, mug, Gildan…" },
+  "filtres": {
+    "titre": "Filtres",
+    "effacer": "Tout effacer",
+    "type": "Type de produit",
+    "impression": "Types d'impression",
+    "marque": "Marques",
+    "actifs": "Filtres actifs",
+    "retirer": "Retirer le filtre {label}"
+  },
+  "compte": { "un": "{n} produit", "plusieurs": "{n} produits" },
+  "tri": { "libelle": "Trier par", "options": [
+    { "value": "", "label": "Pertinence" },
+    { "value": "prix-asc", "label": "Prix croissant" },
+    { "value": "prix-desc", "label": "Prix décroissant" }
+  ] },
+  "vide": { "titre": "Aucun produit ne correspond.", "texte": "Retirez un filtre ou essayez un autre mot.", "action": "Effacer la recherche et les filtres" },
+  "vendre": {
+    "titre": "Vendez ces produits sur votre site.",
+    "texte": "Personnalisez-les à votre marque, fixez vos prix et placez la boutique sur votre site. On fabrique à chaque vente.",
+    "action": { "label": "Parler de ma boutique", "href": "/contact?sujet=boutique" }
+  },
+  "devis": {
+    "titre": "Une commande en volume ?",
+    "texte": "Décrivez ce qu'il vous faut : produits, quantités, tailles. On vous répond avec un devis et un aperçu sous [X] jours ouvrés.",
+    "aria": "Demande de devis",
+    "champs": {
+      "entreprise": "Entreprise",
+      "nom": "Nom",
+      "email": "E-mail",
+      "besoin": "Votre besoin",
+      "exemple": "Par exemple : 40 sweats marine brodés au cœur, tailles S à XL"
+    },
+    "erreurs": { "nom": "Indiquez votre nom.", "email": "Indiquez une adresse e-mail valide.", "besoin": "Décrivez votre besoin en quelques mots." },
+    "envoyer": "Envoyer la demande",
+    "envoi": "Envoi…",
+    "recue": { "titre": "Demande envoyée", "texte": "On vous répond à {email} avec un devis et un aperçu." },
+    "erreur": { "titre": "La demande n'est pas partie", "texte": "Un souci technique de notre côté. Réessayez, ou écrivez-nous directement.", "reessayer": "Réessayer" },
+    "encore": "Envoyer une autre demande"
+  }
+}

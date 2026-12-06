@@ -1,0 +1,127 @@
+{
+  "nom": "LuxPrint",
+  "url": "https://luxprint.lu",
+  "email": "contact@luxflow.lu",
+  "titreOnglet": "Produits personnalisés pour les entreprises",
+  "description": "Tenues d'équipe, cadeaux clients et produits à vendre, personnalisés à vos couleurs et fabriqués à la demande, dès une pièce.",
+  "accroche": "Produits personnalisés pour les entreprises, fabriqués à la demande et livrés dans [N] pays d'Europe. Un maillon de l'écosystème LuxFlow.",
+  "nav": [
+    {
+      "label": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "label": "Ressources",
+      "href": "/ressources"
+    },
+    {
+      "label": "Aide",
+      "href": "/faq"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "cta": {
+    "label": "Demander un devis",
+    "href": "/catalogue#devis"
+  },
+  "pied": {
+    "titre": "Plan du site",
+    "colonnes": [
+      {
+        "titre": "Produits",
+        "liens": [
+          {
+            "label": "Catalogue",
+            "href": "/catalogue"
+          },
+          {
+            "label": "Ressources",
+            "href": "/ressources"
+          }
+        ]
+      },
+      {
+        "titre": "Entreprises",
+        "liens": [
+          {
+            "label": "Demander un devis",
+            "href": "/catalogue#devis"
+          },
+          {
+            "label": "Parler de ma boutique",
+            "href": "/contact?sujet=boutique"
+          }
+        ]
+      },
+      {
+        "titre": "Aide",
+        "liens": [
+          {
+            "label": "Questions fréquentes",
+            "href": "/faq"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "titre": "Légal",
+        "liens": [
+          {
+            "label": "Mentions légales",
+            "href": "/mentions-legales"
+          },
+          {
+            "label": "Conditions de vente",
+            "href": "/conditions"
+          },
+          {
+            "label": "Confidentialité",
+            "href": "/confidentialite"
+          },
+          {
+            "label": "Cookies",
+            "href": "/cookies"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 LuxPrint",
+    "propulse": {
+      "label": "Propulsé par LuxFlow",
+      "href": "https://luxflow.lu"
+    },
+    "nouveautes": {
+      "titre": "Les nouveautés du catalogue",
+      "texte": "Nouveaux produits et techniques, une fois par mois au plus.",
+      "libelle": "Votre e-mail",
+      "exemple": "vous@entreprise.fr",
+      "bouton": "S'inscrire",
+      "erreur": "Indiquez une adresse e-mail valide.",
+      "recue": "C'est noté : vous recevrez les prochaines nouveautés à {email}.",
+      "echec": "L'inscription n'a pas pu être enregistrée. Réessayez, ou écrivez-nous à {email}."
+    }
+  },
+  "ui": {
+    "evitement": "Aller au contenu",
+    "menu": {
+      "logo": "LuxPrint, accueil",
+      "principal": "Navigation principale",
+      "mobile": "Menu",
+      "ouvrir": "Ouvrir le menu",
+      "fermer": "Fermer le menu",
+      "accueil": "Accueil"
+    },
+    "ariane": "Fil d'Ariane",
+    "aPartirDe": "À partir de",
+    "nouvelOnglet": "(nouvel onglet)",
+    "envoi": {
+      "piege": "Ne pas remplir ce champ"
+    }
+  }
+}

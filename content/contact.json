@@ -1,0 +1,38 @@
+{
+  "meta": { "description": "Une question sur un devis, un fichier ou la boutique intégrée ? Écrivez à LuxPrint." },
+  "titre": "Nous écrire.",
+  "texte": "Une question sur un devis, un fichier ou votre boutique ? On vous répond sous [X] heures ouvrées.",
+  "aria": "Formulaire de contact",
+  "champs": {
+    "nom": "Nom",
+    "email": "E-mail",
+    "entreprise": "Entreprise (facultatif)",
+    "sujet": "Sujet",
+    "sujetVide": "Choisissez un sujet",
+    "produit": "Produit concerné",
+    "message": "Message"
+  },
+  "sujets": [
+    { "value": "devis", "label": "Un devis ou une commande d'équipe" },
+    { "value": "commande", "label": "Une commande en cours" },
+    { "value": "boutique", "label": "La boutique intégrée" },
+    { "value": "fichier", "label": "Un problème de fichier ou d'impression" },
+    { "value": "autre", "label": "Autre chose" }
+  ],
+  "minimum": 20,
+  "aide": { "assez": "Merci, c'est assez détaillé.", "encore": "Encore {n} caractère(s) au minimum, pour qu'on puisse vous répondre du premier coup." },
+  "erreurs": { "nom": "Indiquez votre nom.", "email": "Indiquez une adresse e-mail valide.", "sujet": "Choisissez un sujet." },
+  "envoyer": "Envoyer le message",
+  "recue": { "titre": "Merci {nom}.", "texte": "On vous répond à {email} sous [X] heures ouvrées. Une copie de votre message vient de partir dans votre boîte." },
+  "erreur": { "titre": "Le message n'est pas parti", "texte": "Un souci technique de notre côté. Réessayez, ou écrivez-nous directement.", "reessayer": "Réessayer" },
+  "encore": "Envoyer un autre message",
+  "avant": {
+    "titre": "Avant d'écrire",
+    "liens": [
+      { "label": "Questions fréquentes", "href": "/faq" },
+      { "label": "Préparer son fichier", "href": "/ressources#fichier" },
+      { "label": "Demander un devis en volume", "href": "/catalogue#devis" }
+    ]
+  },
+  "parEmail": { "titre": "Par e-mail", "note": "Du lundi au vendredi." }
+}

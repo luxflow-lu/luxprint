@@ -1,0 +1,10 @@
+{
+  "code": "404",
+  "titre": "Cette page n'existe pas.",
+  "texte": "Le lien est peut-être ancien, ou le produit n'est plus au catalogue.",
+  "actions": [
+    { "label": "Voir le catalogue", "href": "/catalogue" },
+    { "label": "Retour à l'accueil", "href": "/" }
+  ],
+  "signaler": { "label": "Signaler un lien cassé", "href": "/contact?sujet=autre" }
+}

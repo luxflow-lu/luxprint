@@ -1,0 +1,11 @@
+# Dépendances et sorties de build
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# Secrets : jamais suivis. `.env.example` reste suivi : il ne porte aucune valeur.
+.env
+.env.local
+.env.*.local

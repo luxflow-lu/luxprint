@@ -1,0 +1,175 @@
+/* LuxPrint — theme.css : surcharges du contrat --lf-* seulement (+ extensions --lfx-* déclarées).
+ * Repris de la feuille de la maquette « LuxPrint — Maquette fonctionnelle » (06/12/2026).
+ * Couleur de marque : l'orange du logo, #ff9d00. Texte sombre posé dessus (9,3:1) ; JAMAIS de blanc
+ * sur l'orange (2,1:1). Texte orange sur fond clair : --lfx-brand-ink (4,7:1).
+ * Deux portées : :root / .lf-root = clair · .lf-night = sombre (en-tête, hero, sections sombres, pied).
+ * Les jetons de composant qui lisent une couleur de portée sont re-déclarés dans CHAQUE portée.
+ */
+:root, .lf-root {
+  --lf-bg: #ffffff;
+  --lf-surface-1: #f7f8fa;
+  --lf-surface-2: #eef0f4;
+  --lf-surface-3: #e2e5eb;
+  --lf-text: #4b5565;
+  --lf-foreground: var(--lf-text);
+  --lf-titles: #0a0d14;
+  --lf-muted: #6b7280;
+  --lf-muted-foreground: var(--lf-muted);
+  --lf-border: #e6e8ee;
+  --lf-accent: #ff9d00;
+  --lf-accent-foreground: #0a0d14;
+  --lf-accent-hover: #ffb13d;
+  --lf-ring: #b35c00;
+  --lf-success: #15803d;
+  --lf-success-bg: #dcfce7;
+  --lf-info: #1d4ed8;
+  --lf-info-bg: #dbeafe;
+  --lf-warning: #b45309;
+  --lf-warning-bg: #fef3c7;
+  --lf-danger: #dc2626;
+  --lf-text-h2: clamp(2rem, 3.6vw, 3rem);
+  --lf-text-h3: 1.25rem;
+  --lf-text-display-lg: clamp(2.75rem, 6vw, 5.25rem);
+  --lf-text-body: 1rem;
+  --lf-text-body-lg: 1.1875rem;
+  --lf-text-small: 0.9375rem;
+  --lf-text-form: 0.875rem;
+  --lf-radius-md: 0.625rem;
+  --lf-radius-lg: 0.875rem;
+  --lf-radius-xl: 1.25rem;
+  --lf-radius-2xl: 1.75rem;
+  --lf-radius-full: 9999px;
+  --lf-container-md: 768px;
+  --lf-container-xl: 1200px;
+  --lf-container-nav: 1200px;
+  --lf-font-sans: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --lf-font-heading: var(--font-inter-tight), "Inter Tight", var(--font-inter), Inter, ui-sans-serif, sans-serif;
+
+  /* Extensions LuxPrint (hors contrat, déclarées dans INVENTAIRE_BANQUE.md) */
+  --lfx-brand: #ff9d00;
+  --lfx-brand-ink: #b35c00;
+  --lfx-brand-soft: #fff3df;
+  --lfx-glow-rgb: 255, 157, 0;
+  --lfx-control-border: #8f97a5;
+  --lfx-shadow-lift: 0 10px 30px -18px rgba(10, 13, 20, 0.45);
+  --lfx-shadow-float: 0 40px 80px -40px rgba(5, 7, 12, 0.6);
+
+  /* ── Jetons de composant : le thème de la maquette en valeurs ── */
+  --lf-btn-radius: var(--lf-radius-full);
+  --lf-btn-padding-y-md: 0;
+  --lf-btn-font-size-md: var(--lf-text-small);
+  --lf-btn-min-height-md: 2.75rem;
+  --lf-btn-padding-y-lg: 0;
+  --lf-btn-font-size-lg: var(--lf-text-body);
+  --lf-btn-min-height-lg: 3.25rem;
+  --lf-btn-primary-hover-opacity: 1;
+  --lf-btn-secondary-bg: transparent;
+  --lf-btn-gap: var(--lf-gap-sm);
+  --lf-card-radius: var(--lf-radius-2xl);
+  --lf-card-padding: var(--lf-gap-lg) var(--lf-gap-xl) var(--lf-gap-xl);
+  --lf-card-title-size: 1.375rem;
+  --lf-card-title-font: var(--lf-font-heading);
+  --lf-card-title-tracking: -0.02em;
+  --lf-card-description-leading: 1.6;
+  --lf-input-min-height: 2.75rem;
+  --lf-input-padding-x: 0.875rem;
+  --lf-input-font-size: var(--lf-text-small);
+  --lf-textarea-min-height: 7.5rem;
+  --lf-field-gap: 0.375rem;
+  --lf-field-error-size: 0.8125rem;
+  --lf-heading-font: var(--lf-font-heading);
+  --lf-heading-weight-display: var(--lf-font-semibold);
+  --lf-heading-weight-h1: var(--lf-font-semibold);
+  --lf-heading-weight-h2: var(--lf-font-semibold);
+  --lf-heading-leading-display: 1.03;
+  --lf-heading-leading-h2: 1.08;
+  --lf-heading-tracking-display: -0.045em;
+  --lf-heading-tracking-h2: -0.035em;
+  --lf-section-title-leading: 1.08;
+  --lf-section-title-tracking: -0.035em;
+  --lf-section-header-max-width: 45rem;
+  --lf-section-header-margin-bottom: var(--lf-margin-xl);
+  --lf-section-title-margin: 0;
+  --lf-section-subtitle-leading: 1.6;
+  /* Accordéon : filets entre les questions (maquette), pas de cadre par question */
+  --lf-accordion-border: none;
+  --lf-accordion-radius: 0;
+  --lf-accordion-trigger-padding: var(--lf-gap-md) 0;
+  --lf-accordion-trigger-min-height: 4rem;
+  --lf-accordion-trigger-size: 1.0625rem;
+  --lf-accordion-trigger-weight: var(--lf-font-semibold);
+  --lf-accordion-body-size: var(--lf-text-body);
+  --lf-accordion-body-padding: 0 0 1.25rem;
+  --lf-footer-padding-x: 0;
+  --lf-footer-title-size: var(--lf-text-small);
+  --lf-footer-link-weight: var(--lf-font-normal);
+  --lf-skip-link-bg: var(--lf-accent);
+  --lf-skip-link-color: var(--lf-accent-foreground);
+  --lf-skip-link-z: var(--lf-z-toast);
+  --lf-skip-link-radius: var(--lf-radius-full);
+  --lf-skip-link-border: none;
+  --lf-skip-link-top: var(--lf-gap-md);
+  /* Lus dans la portée : re-déclarés en .lf-night */
+  --lf-btn-primary-hover-bg: var(--lf-accent-hover);
+  --lf-btn-secondary-color: var(--lf-titles);
+  --lf-btn-secondary-border: var(--lf-border);
+  --lf-btn-secondary-hover-bg: var(--lf-surface-2);
+  --lf-btn-ghost-color: var(--lf-text);
+  --lf-btn-ghost-hover-bg: var(--lf-surface-2);
+  --lf-card-bg: var(--lf-surface-1);
+  --lf-card-description-color: var(--lf-text);
+  --lf-input-bg: var(--lf-bg);
+  --lf-input-color: var(--lf-titles);
+  --lf-input-border-color: var(--lfx-control-border);
+  --lf-field-label-color: var(--lf-foreground);
+  --lf-accordion-icon-color: var(--lf-titles);
+  --lf-accordion-item-border: none;
+  --lf-footer-link-color: var(--lf-text);
+}
+
+.lf-night {
+  color-scheme: dark;
+  --lf-foreground: var(--lf-text);
+  --lf-muted-foreground: var(--lf-muted);
+  --lf-bg: #05070c;
+  --lf-surface-1: #0c1017;
+  --lf-surface-2: #121722;
+  --lf-surface-3: #1b2130;
+  --lf-text: #a9b1c1;
+  --lf-titles: #ffffff;
+  --lf-muted: #8a93a6;
+  --lf-border: rgba(255, 255, 255, 0.1);
+  --lf-accent: #ff9d00;
+  --lf-accent-foreground: #0a0d14;
+  --lf-accent-hover: #ffb13d;
+  --lf-ring: #ff9d00;
+  --lf-success: #4ade80;
+  --lf-success-bg: rgba(74, 222, 128, 0.12);
+  --lf-info: #60a5fa;
+  --lf-info-bg: rgba(96, 165, 250, 0.14);
+  --lf-warning: #fbbf24;
+  --lf-warning-bg: rgba(251, 191, 36, 0.14);
+  --lf-danger: #f87171;
+  --lfx-brand-ink: #ff9d00;
+  --lfx-brand-soft: rgba(255, 157, 0, 0.12);
+  --lfx-control-border: rgba(255, 255, 255, 0.28);
+  --lfx-shadow-lift: 0 10px 30px -18px rgba(0, 0, 0, 0.8);
+  --lfx-shadow-float: 0 40px 100px -40px rgba(0, 0, 0, 0.9);
+  --lf-btn-primary-hover-bg: var(--lf-accent-hover);
+  --lf-btn-secondary-color: var(--lf-titles);
+  --lf-btn-secondary-border: var(--lf-border);
+  --lf-btn-secondary-hover-bg: var(--lf-surface-2);
+  --lf-btn-ghost-color: var(--lf-text);
+  --lf-btn-ghost-hover-bg: var(--lf-surface-2);
+  --lf-card-bg: var(--lf-surface-1);
+  --lf-card-description-color: var(--lf-text);
+  --lf-input-bg: var(--lf-bg);
+  --lf-input-color: var(--lf-titles);
+  --lf-input-border-color: var(--lfx-control-border);
+  --lf-field-label-color: var(--lf-foreground);
+  --lf-accordion-icon-color: var(--lf-titles);
+  --lf-accordion-item-border: none;
+  --lf-footer-link-color: var(--lf-text);
+  background: var(--lf-bg);
+  color: var(--lf-text);
+}

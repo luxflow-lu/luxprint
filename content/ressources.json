@@ -1,0 +1,64 @@
+{
+  "meta": { "description": "Préparer un fichier qui s'imprime bien, vérifier la résolution d'une image, choisir la technique d'impression, prendre ses mesures." },
+  "titre": "Ressources.",
+  "texte": "Tout pour préparer un fichier qui s'imprime bien et choisir la bonne technique.",
+  "sommaire": "Sommaire",
+  "parties": [
+    { "id": "fichier", "label": "Préparer son fichier" },
+    { "id": "calcul", "label": "Vérifier la résolution" },
+    { "id": "techniques", "label": "Techniques d'impression" },
+    { "id": "tailles", "label": "Prendre ses mesures" },
+    { "id": "entretien", "label": "Entretien" }
+  ],
+  "fichier": {
+    "titre": "Préparer son fichier.",
+    "regles": [
+      { "title": "Le bon format", "description": "PNG, JPG, WEBP ou GIF. Préférez le PNG pour un logo : il garde la transparence." },
+      { "title": "300 dpi à la taille réelle", "description": "Pour 30 cm de large, il faut environ 3 500 pixels. En dessous de 150 dpi, l'impression devient floue." },
+      { "title": "Un fond transparent", "description": "Sinon, le fond s'imprime aussi. Un PNG propre reste le plus sûr." },
+      { "title": "Une marge de sécurité", "description": "Gardez textes et éléments importants à 5 mm du bord de la zone d'impression au moins." },
+      { "title": "Des traits pas trop fins", "description": "Au moins 1 mm d'épaisseur, et plus encore en broderie, où les petits détails disparaissent." },
+      { "title": "Des couleurs à l'écran", "description": "Votre écran affiche en RVB, l'impression travaille autrement : les couleurs très vives ou fluo peuvent sortir plus douces." }
+    ]
+  },
+  "calcul": {
+    "titre": "Votre image est-elle assez grande ?",
+    "texte": "Indiquez la largeur de votre image en pixels et la largeur d'impression voulue : on calcule la résolution obtenue.",
+    "pixels": "Largeur de l'image (pixels)",
+    "cm": "Largeur imprimée (cm)",
+    "depart": { "pixels": "2400", "cm": "30" },
+    "dpi": "{n} dpi",
+    "dpiVide": "— dpi",
+    "verdicts": {
+      "vide": { "label": "À compléter", "conseil": "Renseignez les deux valeurs." },
+      "excellent": { "label": "Excellent", "conseil": "Votre image sera parfaitement nette à cette taille." },
+      "correct": { "label": "Correct", "conseil": "Rendu correct de loin. Pour un rendu parfait, visez {px} pixels de large." },
+      "faible": { "label": "Trop faible", "conseil": "L'impression sera floue. Il faut environ {px} pixels de large, ou une impression plus petite." }
+    }
+  },
+  "techniques": {
+    "titre": "Techniques d'impression.",
+    "texte": "On choisit la technique selon le produit. Voici ce que chacune fait de mieux.",
+    "ideale": "Idéale pour :",
+    "note": "À savoir :",
+    "ordre": ["DTG", "DTF", "BRO", "SUB", "NUM", "UV"]
+  },
+  "tailles": {
+    "titre": "Prendre ses mesures.",
+    "texte": "Le plus fiable : mesurer un vêtement qui vous va bien, posé à plat, et comparer au guide des tailles de la fiche produit.",
+    "etapes": [
+      { "fort": "Largeur :", "texte": "d'une couture de côté à l'autre, 2 cm sous l'emmanchure." },
+      { "fort": "Longueur :", "texte": "du point le plus haut de l'épaule jusqu'en bas." },
+      { "fort": "Entre deux tailles :", "texte": "prenez la plus grande, le coton peut légèrement rétrécir au premier lavage." }
+    ],
+    "action": { "label": "Voir un guide des tailles", "href": "/catalogue/sweat-a-capuche-molletonne" }
+  },
+  "entretien": {
+    "titre": "Entretien.",
+    "items": [
+      { "titre": "Textile imprimé", "texte": "Lavage à 30 °C sur l'envers, pas de sèche-linge, repassage sur l'envers, jamais sur l'impression." },
+      { "titre": "Textile brodé", "texte": "Lavage à 30 °C sur l'envers. Repassez autour de la broderie, pas dessus." },
+      { "titre": "Mugs et objets", "texte": "Suivez l'étiquette de chaque produit : [consignes lave-vaisselle et micro-ondes à confirmer par produit]." }
+    ]
+  }
+}

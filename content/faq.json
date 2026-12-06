@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "description": "Commandes, fichiers, livraison, boutique intégrée : les réponses aux questions qu'on pose le plus à LuxPrint."
+  },
+  "titre": "Questions fréquentes.",
+  "texte": "Commandes, fichiers, livraison, boutique intégrée : les réponses aux questions qu'on nous pose le plus.",
+  "recherche": {
+    "libelle": "Rechercher une question",
+    "exemple": "Rechercher : délai, fichier, facture…"
+  },
+  "themesAria": "Thèmes",
+  "compte": {
+    "un": "{n} question",
+    "plusieurs": "{n} questions"
+  },
+  "vide": {
+    "titre": "Pas de réponse à cette question.",
+    "texte": "Essayez un autre mot, ou posez-nous la question directement.",
+    "action": {
+      "label": "Nous écrire",
+      "href": "/contact"
+    }
+  },
+  "encore": {
+    "titre": "Vous n'avez pas trouvé ?",
+    "texte": "On vous répond sous [X] heures ouvrées.",
+    "action": {
+      "label": "Nous écrire",
+      "href": "/contact"
+    }
+  },
+  "themes": [
+    {
+      "id": "tout",
+      "label": "Tout"
+    },
+    {
+      "id": "cmd",
+      "label": "Commandes et délais"
+    },
+    {
+      "id": "fichier",
+      "label": "Fichiers et impression"
+    },
+    {
+      "id": "livraison",
+      "label": "Livraison et retours"
+    },
+    {
+      "id": "pro",
+      "label": "Entreprises"
+    },
+    {
+      "id": "boutique",
+      "label": "Boutique intégrée"
+    },
+    {
+      "id": "paiement",
+      "label": "Paiement"
+    }
+  ],
+  "questions": [
+    {
+      "theme": "cmd",
+      "q": "Y a-t-il un minimum de commande ?",
+      "a": "Non. Chaque produit est fabriqué à la demande : une seule pièce suffit. Pour les volumes, demandez un devis."
+    },
+    {
+      "theme": "cmd",
+      "q": "Comment commander ?",
+      "a": "Choisissez vos produits dans le catalogue, puis envoyez votre demande de devis avec votre visuel, les quantités et les tailles. On vous répond avec un prix et un aperçu ; la fabrication démarre quand vous validez."
+    },
+    {
+      "theme": "cmd",
+      "q": "Combien de temps prend la fabrication ?",
+      "a": "Entre [X] jours ouvrés selon le produit et la technique. Le délai de livraison s'ajoute ensuite ; il figure dans le devis."
+    },
+    {
+      "theme": "cmd",
+      "q": "Puis-je modifier ou annuler ma commande ?",
+      "a": "Tant qu'elle n'est pas transmise à l'impression, écrivez-nous avec votre numéro de commande. Une fois en production, elle ne peut plus être modifiée."
+    },
+    {
+      "theme": "fichier",
+      "q": "Quels fichiers puis-je envoyer ?",
+      "a": "PNG, JPG, WEBP ou GIF. Pour un rendu net, prévoyez 300 dpi à la taille d'impression. Un fond transparent (PNG) évite le rectangle blanc autour d'un logo."
+    },
+    {
+      "theme": "fichier",
+      "q": "Mon image est-elle assez grande ?",
+      "a": "Vérifiez-le dans Ressources : indiquez la largeur de l'image en pixels et la largeur d'impression, on calcule la résolution obtenue. En dessous de 150 dpi, l'impression sort floue."
+    },
+    {
+      "theme": "fichier",
+      "q": "L'aperçu est-il fidèle ?",
+      "a": "L'aperçu montre le placement et les proportions. Les couleurs à l'écran peuvent légèrement différer de l'impression, surtout sur les textiles chinés ou foncés."
+    },
+    {
+      "theme": "fichier",
+      "q": "Quelle technique d'impression choisir ?",
+      "a": "On l'adapte au produit : impression directe pour les visuels détaillés sur textile clair, DTF pour les couleurs vives sur textile foncé, broderie pour un logo durable. Le guide complet est dans Ressources."
+    },
+    {
+      "theme": "livraison",
+      "q": "Où livrez-vous ?",
+      "a": "Dans [N] pays d'Europe. [Liste des pays à confirmer.]"
+    },
+    {
+      "theme": "livraison",
+      "q": "Comment suivre ma commande ?",
+      "a": "Le lien de suivi arrive par e-mail à l'expédition."
+    },
+    {
+      "theme": "livraison",
+      "q": "Puis-je retourner un produit ?",
+      "a": "Un produit personnalisé n'est pas repris, sauf défaut de fabrication ou erreur de notre part. Envoyez-nous une photo sous [X] jours : on le refait ou on vous rembourse."
+    },
+    {
+      "theme": "pro",
+      "q": "Comment commander pour toute une équipe ?",
+      "a": "Envoyez-nous le produit, votre logo et la liste des personnes avec leur taille. Tout arrive au même endroit, avec une seule facture."
+    },
+    {
+      "theme": "pro",
+      "q": "Avez-vous des tarifs pour les volumes ?",
+      "a": "Oui, le prix baisse à partir de [N] pièces. Au-delà, le devis le précise."
+    },
+    {
+      "theme": "pro",
+      "q": "Recevez-vous une facture avec TVA ?",
+      "a": "Oui. Indiquez votre société et votre numéro de TVA dans votre demande : la facture est établie à son nom."
+    },
+    {
+      "theme": "boutique",
+      "q": "Comment fonctionne la boutique intégrée ?",
+      "a": "Vous choisissez vos créations et leur prix, puis placez la boutique sur votre site. Vos clients paient chez vous ; on encaisse, on fabrique, on expédie et on vous verse la différence entre votre prix et le coût de fabrication."
+    },
+    {
+      "theme": "boutique",
+      "q": "Mon site n'est pas fait avec LuxFlow, est-ce possible ?",
+      "a": "Oui : un code à coller dans votre site (WordPress, Wix, Webflow, Shopify…) ou un lien vers votre page boutique."
+    },
+    {
+      "theme": "boutique",
+      "q": "Quand suis-je payé ?",
+      "a": "Les montants des ventes sont versés sur le compte que vous indiquez. Fréquence : [à définir]."
+    },
+    {
+      "theme": "paiement",
+      "q": "Quels moyens de paiement acceptez-vous ?",
+      "a": "[Moyens de paiement à confirmer, comme la carte ou le virement pour les entreprises.]"
+    }
+  ],
+  "reponsesAria": "Réponses"
+}

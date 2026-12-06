@@ -1,0 +1,402 @@
+{
+ "techniques": {
+  "DTG": {
+   "nom": "Impression directe (DTG)",
+   "texte": "L’encre est imprimée dans les fibres du textile.",
+   "ideale": "visuels détaillés, dégradés, photos sur textile clair",
+   "note": "moins éclatante sur les coloris très foncés"
+  },
+  "DTF": {
+   "nom": "Impression DTF",
+   "texte": "Le visuel est imprimé sur un film puis transféré à chaud.",
+   "ideale": "couleurs vives, logos sur textile foncé",
+   "note": "léger toucher en surface"
+  },
+  "BRO": {
+   "nom": "Broderie",
+   "texte": "Le motif est cousu au fil, point par point.",
+   "ideale": "logos sur casquettes, polos et sweats",
+   "note": "nombre de couleurs et finesse des détails limités"
+  },
+  "SUB": {
+   "nom": "Sublimation",
+   "texte": "L’encre est transformée en gaz et pénètre la matière.",
+   "ideale": "mugs, bonnets et sacs à impression intégrale",
+   "note": "fonctionne sur polyester et surfaces traitées"
+  },
+  "NUM": {
+   "nom": "Impression numérique",
+   "texte": "Impression haute définition sur papier.",
+   "ideale": "affiches, cadres, stickers",
+   "note": "papier mat épais pour éviter les reflets"
+  },
+  "UV": {
+   "nom": "Impression UV",
+   "texte": "L’encre sèche instantanément sous une lampe UV.",
+   "ideale": "coques de téléphone et objets rigides",
+   "note": "rendu net et résistant aux rayures légères"
+  }
+ },
+ "produits": [
+  {
+   "id": "71",
+   "slug": "t-shirt-coton-peigne",
+   "nom": "T-shirt coton peigné",
+   "ref": "Bella + Canvas 3001",
+   "type": "T-shirts",
+   "techniques": [
+    "DTG",
+    "DTF",
+    "BRO"
+   ],
+   "marque": "Bella + Canvas",
+   "forme": "tee",
+   "teinte": "#16181d",
+   "prix": 17.9
+  },
+  {
+   "id": "12",
+   "slug": "t-shirt-softstyle",
+   "nom": "T-shirt Softstyle",
+   "ref": "Gildan 64000",
+   "type": "T-shirts",
+   "techniques": [
+    "DTG",
+    "DTF"
+   ],
+   "marque": "Gildan",
+   "forme": "tee",
+   "teinte": "#f4f4f2",
+   "prix": 14.9
+  },
+  {
+   "id": "438",
+   "slug": "t-shirt-classique-100-coton",
+   "nom": "T-shirt classique 100 % coton",
+   "ref": "Gildan 5000",
+   "type": "T-shirts",
+   "techniques": [
+    "DTG",
+    "DTF"
+   ],
+   "marque": "Gildan",
+   "forme": "tee",
+   "teinte": "#1f2a44",
+   "prix": 15.9
+  },
+  {
+   "id": "162",
+   "slug": "t-shirt-tri-blend-aspect-vintage",
+   "nom": "T-shirt tri-blend, aspect vintage",
+   "ref": "Bella + Canvas 3413",
+   "type": "T-shirts",
+   "techniques": [
+    "DTG"
+   ],
+   "marque": "Bella + Canvas",
+   "forme": "tee",
+   "teinte": "#8a8f99",
+   "prix": 21.9
+  },
+  {
+   "id": "223",
+   "slug": "t-shirt-col-v",
+   "nom": "T-shirt col V",
+   "ref": "Bella + Canvas 3005",
+   "type": "T-shirts",
+   "techniques": [
+    "DTG"
+   ],
+   "marque": "Bella + Canvas",
+   "forme": "tee",
+   "teinte": "#b9bcc2",
+   "prix": 18.9
+  },
+  {
+   "id": "57",
+   "slug": "t-shirt-manches-longues",
+   "nom": "T-shirt manches longues",
+   "ref": "Gildan 2400",
+   "type": "Manches longues",
+   "techniques": [
+    "DTG",
+    "DTF"
+   ],
+   "marque": "Gildan",
+   "forme": "tee",
+   "teinte": "#f4f4f2",
+   "prix": 22.9
+  },
+  {
+   "id": "146",
+   "slug": "sweat-a-capuche-molletonne",
+   "nom": "Sweat à capuche molletonné",
+   "ref": "Gildan 18500",
+   "type": "Hoodies",
+   "techniques": [
+    "DTG",
+    "DTF",
+    "BRO"
+   ],
+   "marque": "Gildan",
+   "forme": "hoodie",
+   "teinte": "#1f2a44",
+   "prix": 34.9,
+   "titre": "Sweat à capuche unisexe molletonné",
+   "grammage": "271 g/m²",
+   "coloris": [
+    {
+     "nom": "Noir",
+     "teinte": "#16181d"
+    },
+    {
+     "nom": "Marine",
+     "teinte": "#1f2a44"
+    },
+    {
+     "nom": "Blanc",
+     "teinte": "#f4f4f2"
+    },
+    {
+     "nom": "Gris sport",
+     "teinte": "#b9bcc2"
+    },
+    {
+     "nom": "Gris anthracite",
+     "teinte": "#4a4e57"
+    },
+    {
+     "nom": "Sable",
+     "teinte": "#d9c7a7"
+    },
+    {
+     "nom": "Vert forêt",
+     "teinte": "#1f4d3a"
+    },
+    {
+     "nom": "Bordeaux",
+     "teinte": "#7a1f2b"
+    }
+   ],
+   "tailles": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "vues": true,
+   "description": [
+    "Le sweat dans lequel on s’enroule le soir : doux, lisse, et chaud sans être lourd.",
+    [
+     "50 % coton prérétréci, 50 % polyester",
+     "Heather Sport Dark Navy : 40 % coton, 60 % polyester",
+     "Grammage : 271 g/m²",
+     "Fil filé à jet d’air, toucher doux et moins de boulochage",
+     "Capuche doublée, cordon assorti",
+     "Poignets et bas de corps côtelés avec élasthanne",
+     "Poche kangourou",
+     "Produit vierge fabriqué au Bangladesh, au Nicaragua, au Honduras ou au Salvador"
+    ],
+    "Avertissement : en raison des propriétés du tissu, le coloris blanc peut paraître blanc cassé plutôt que blanc vif."
+   ],
+   "emplacements": [
+    "Devant : compris dans le prix",
+    "Grand devant : compris dans le prix (à la place du devant)",
+    "Dos : + [prix]",
+    "Manche gauche : + [prix]",
+    "Manche droite : + [prix]",
+    "Étiquette intérieure : + [prix]"
+   ]
+  },
+  {
+   "id": "145",
+   "slug": "sweat-col-rond",
+   "nom": "Sweat col rond",
+   "ref": "Gildan 18000",
+   "type": "Sweatshirts",
+   "techniques": [
+    "DTG",
+    "DTF",
+    "BRO"
+   ],
+   "marque": "Gildan",
+   "forme": "tee",
+   "teinte": "#b9bcc2",
+   "prix": 29.9
+  },
+  {
+   "id": "692",
+   "slug": "sweat-a-capuche-zippe",
+   "nom": "Sweat à capuche zippé",
+   "ref": "Gildan 18600",
+   "type": "Hoodies",
+   "techniques": [
+    "DTG",
+    "BRO"
+   ],
+   "marque": "Gildan",
+   "forme": "hoodie",
+   "teinte": "#16181d",
+   "prix": 39.9
+  },
+  {
+   "id": "892",
+   "slug": "sweat-oversize-molleton-epais",
+   "nom": "Sweat oversize molleton épais",
+   "ref": "Bella + Canvas 4719",
+   "type": "Hoodies",
+   "techniques": [
+    "DTG",
+    "BRO"
+   ],
+   "marque": "Bella + Canvas",
+   "forme": "hoodie",
+   "teinte": "#d9c7a7",
+   "prix": 49.9
+  },
+  {
+   "id": "458",
+   "slug": "bonnet-a-impression-integrale",
+   "nom": "Bonnet à impression intégrale",
+   "ref": "Double épaisseur",
+   "type": "Bonnets",
+   "techniques": [
+    "SUB"
+   ],
+   "marque": "Printful",
+   "forme": "beanie",
+   "teinte": "#16181d",
+   "prix": 24.9
+  },
+  {
+   "id": "274",
+   "slug": "grand-tote-bag-avec-poche",
+   "nom": "Grand tote bag avec poche",
+   "ref": "Impression intégrale",
+   "type": "Tote bags",
+   "techniques": [
+    "SUB"
+   ],
+   "marque": "Printful",
+   "forme": "tote",
+   "teinte": "#e8dcc4",
+   "prix": 26.9
+  },
+  {
+   "id": "300",
+   "slug": "mug-noir-brillant",
+   "nom": "Mug noir brillant",
+   "ref": "Céramique, 33 ou 44 cl",
+   "type": "Mugs",
+   "techniques": [
+    "SUB"
+   ],
+   "marque": "Printful",
+   "forme": "mug",
+   "teinte": "#16181d",
+   "prix": 15.9
+  },
+  {
+   "id": "403",
+   "slug": "mug-blanc-interieur-colore",
+   "nom": "Mug blanc, intérieur coloré",
+   "ref": "Céramique, 33 ou 44 cl",
+   "type": "Mugs",
+   "techniques": [
+    "SUB"
+   ],
+   "marque": "Printful",
+   "forme": "mug",
+   "teinte": "#f4f4f2",
+   "prix": 14.9
+  },
+  {
+   "id": "268",
+   "slug": "affiche-papier-mat-epais",
+   "nom": "Affiche papier mat épais",
+   "ref": "189 g/m², de A4 à 61 × 91 cm",
+   "type": "Posters",
+   "techniques": [
+    "NUM"
+   ],
+   "marque": "Printful",
+   "forme": "poster",
+   "teinte": "#ffffff",
+   "prix": 12.9
+  },
+  {
+   "id": "304",
+   "slug": "affiche-encadree",
+   "nom": "Affiche encadrée",
+   "ref": "Cadre noir, blanc ou chêne",
+   "type": "Posters",
+   "techniques": [
+    "NUM"
+   ],
+   "marque": "Printful",
+   "forme": "framed",
+   "teinte": "#ffffff",
+   "prix": 39.9
+  },
+  {
+   "id": "366",
+   "slug": "affiche-encadree-avec-passe-partout",
+   "nom": "Affiche encadrée avec passe-partout",
+   "ref": "Cadre en bois d’ayous",
+   "type": "Posters",
+   "techniques": [
+    "NUM"
+   ],
+   "marque": "Printful",
+   "forme": "framed",
+   "teinte": "#ffffff",
+   "prix": 44.9
+  },
+  {
+   "id": "358",
+   "slug": "stickers-decoupes-a-la-forme",
+   "nom": "Stickers découpés à la forme",
+   "ref": "Vinyle très opaque",
+   "type": "Stickers",
+   "techniques": [
+    "NUM"
+   ],
+   "marque": "Printful",
+   "forme": "sticker",
+   "teinte": "#ff9d00",
+   "prix": 3.9
+  },
+  {
+   "id": "683",
+   "slug": "coque-rigide-pour-iphone",
+   "nom": "Coque rigide pour iPhone",
+   "ref": "Polycarbonate",
+   "type": "Coques téléphone",
+   "techniques": [
+    "UV"
+   ],
+   "marque": "Printful",
+   "forme": "phone",
+   "teinte": "#16181d",
+   "prix": 16.9
+  },
+  {
+   "id": "181",
+   "slug": "coque-transparente-pour-iphone",
+   "nom": "Coque transparente pour iPhone",
+   "ref": "Dos rigide, côtés souples",
+   "type": "Coques téléphone",
+   "techniques": [
+    "UV"
+   ],
+   "marque": "Printful",
+   "forme": "phone",
+   "teinte": "#e2e5eb",
+   "prix": 17.9
+  }
+ ]
+}

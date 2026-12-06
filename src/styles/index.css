@@ -1,0 +1,11 @@
+/*
+ * L'ENTRÉE UNIQUE DES FEUILLES : contrat → composants de la banque → sémantique → sections → thème
+ * du projet. ⛔ Pas plusieurs `import '…css'` dans le layout : Next réordonnait alors la banque APRÈS
+ * le thème (mesuré sur The Epil House, 07/11/2026). ⛔ Pas de compat.css.
+ */
+@import '@luxflow/tokens/contract.css';
+@import '@luxflow/ui/styles/components.css';
+@import '@luxflow/tokens/semantics.css';
+@import '@luxflow/sections/styles/sections.css';
+@import '../../theme/theme.css';
+@import '../../theme/luxprint.css';

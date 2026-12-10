@@ -112,10 +112,7 @@
     "menu": {
       "logo": "LuxPrint, accueil",
       "principal": "Navigation principale",
-      "mobile": "Menu",
-      "ouvrir": "Ouvrir le menu",
-      "fermer": "Fermer le menu",
-      "accueil": "Accueil"
+      "bouton": "Menu"
     },
     "ariane": "Fil d'Ariane",
     "aPartirDe": "À partir de",

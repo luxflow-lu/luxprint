@@ -8,6 +8,7 @@
 import { useState } from "react";
 import { Card, StatusBadge } from "@luxflow/ui";
 import { accueil } from "@/lib/contenu";
+import { Pastilles } from "./Pastilles";
 import { VisuelProduit, sombre } from "./VisuelProduit";
 import type { Forme } from "@/lib/contenu";
 
@@ -34,13 +35,7 @@ export function ApercuHero() {
           </span>
         </div>
         <div className="lfx-hero-carte-pied">
-          <div role="group" aria-label={a.coloris} className="lfx-pastilles">
-            {a.teintes.map((t, k) => (
-              <button key={t.nom} type="button" className="lfx-pastille" aria-pressed={k === i} aria-label={t.nom} onClick={() => setI(k)} style={{ "--lfx-teinte": t.teinte } as React.CSSProperties}>
-                <span />
-              </button>
-            ))}
-          </div>
+          <Pastilles label={a.coloris} teintes={a.teintes} choisie={i} onChoix={setI} />
           <span className="lfx-hero-coloris">{a.coloris} : <strong>{c.nom}</strong></span>
         </div>
       </Card>

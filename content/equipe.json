@@ -1,0 +1,122 @@
+{
+  "_source": "Maquette Claude Design « LuxPrint — Maquette fonctionnelle », écran Equipe (06/12/2026). Tant que le panier et le paiement n'existent pas (lot 2.3), la commande part en DEMANDE DE DEVIS (origine « equipe ») : pas de « Ajouter au panier », pas de prix de port inventé, paliers « [à confirmer] ».",
+  "meta": {
+    "titre": "Commande d'équipe",
+    "description": "Une commande pour toute l'équipe : choisissez le produit, listez les personnes et leur taille, recevez un devis avec une seule facture."
+  },
+  "pastille": "Commande d'équipe",
+  "titre": "Une commande, la bonne taille pour chacun.",
+  "texte": "Choisissez le produit, listez les personnes et leur taille, on livre tout au même endroit avec une seule facture. Le tarif baisse avec la quantité.",
+  "produit": {
+    "titre": "Le produit",
+    "aria": "Produit de l'équipe",
+    "aPartirDe": "dès {prix} / pièce",
+    "autre": {
+      "label": "Voir tout le catalogue",
+      "href": "/catalogue"
+    }
+  },
+  "tailles": {
+    "titre": "Les tailles",
+    "saisie": {
+      "aria": "Façon de saisir",
+      "personne": "Par personne",
+      "taille": "Par taille"
+    },
+    "uniqueLibelle": "Taille unique",
+    "colonnes": {
+      "nom": "Nom ou poste",
+      "taille": "Taille",
+      "quantite": "Quantité",
+      "texte": "Texte imprimé"
+    },
+    "nomPlaceholder": "Nom ou poste",
+    "textePlaceholder": "Prénom ou numéro",
+    "nomAria": "Nom, ligne {n}",
+    "tailleAria": "Taille, ligne {n}",
+    "texteAria": "Texte imprimé, ligne {n}",
+    "quantiteAria": "Quantité, ligne {n}",
+    "quantiteTailleAria": "Quantité en {taille}",
+    "choisir": "Taille",
+    "supprimer": "Supprimer la ligne {n}",
+    "diminuer": "Diminuer",
+    "augmenter": "Augmenter",
+    "ajouter": "Ajouter une personne",
+    "importer": "Importer une liste (CSV)",
+    "deposer": " ou déposez le fichier ici",
+    "format": "Format du fichier : une personne par ligne, « nom;taille;quantité ». Un copier-coller depuis un tableur marche aussi. Exemple : Camille;M;1",
+    "importees": "{n} personne(s) importée(s).",
+    "ignorees": "{n} ligne(s) ignorée(s) : {lignes}. Vérifiez la taille et la quantité.",
+    "rien": "Aucune ligne lisible. Utilisez le format nom;taille;quantité.",
+    "nominatif": {
+      "label": "Imprimer un prénom ou un numéro différent sur chaque pièce",
+      "aide": "Une colonne s'ajoute à la liste. On prépare un fichier d'impression par personne."
+    },
+    "parTailleAide": "Pratique quand vous ne connaissez pas encore les noms. Vous pourrez répartir les pièces à la réception.",
+    "erreurs": {
+      "nom": "Indiquez un nom.",
+      "taille": "Choisissez.",
+      "texte": "40 caractères au plus."
+    }
+  },
+  "livraison": {
+    "titre": "La livraison",
+    "groupee": {
+      "titre": "Tout à une seule adresse",
+      "texte": "Un colis pour toute l'équipe."
+    },
+    "individuelle": {
+      "titre": "Un envoi à chaque personne",
+      "texte": "On vous demande les adresses avec le devis. Un port par colis."
+    },
+    "individuelleIndisponible": "Disponible en saisie par personne."
+  },
+  "coordonnees": {
+    "titre": "Vos coordonnées",
+    "champs": {
+      "entreprise": "Entreprise ou association",
+      "nom": "Nom",
+      "email": "E-mail",
+      "message": "Votre logo, vos couleurs, une date à tenir (facultatif)"
+    },
+    "exemple": "Logo brodé en blanc côté cœur, livraison avant le 15 mars.",
+    "logo": "Votre logo : envoyez-le en réponse à notre e-mail, en PNG ou en SVG.",
+    "erreurs": {
+      "nom": "Indiquez votre nom.",
+      "email": "Indiquez une adresse e-mail valide."
+    }
+  },
+  "recap": {
+    "titre": "Récapitulatif",
+    "pieces": "{n} pièce(s)",
+    "unitaire": "dès {prix} / pièce",
+    "degressif": "Tarif dégressif",
+    "degressifValeur": "[à confirmer]",
+    "livraison": "Livraison",
+    "livraisonValeur": "chiffrée dans le devis",
+    "total": "Estimation",
+    "totalNote": "Prix catalogue « dès », hors port. Le devis donne le prix exact : coloris, emplacements imprimés, tarif dégressif.",
+    "erreurLignes": "Complétez les lignes signalées.",
+    "erreurPieces": "Ajoutez au moins une pièce.",
+    "envoyer": "Recevoir le devis",
+    "envoi": "Envoi…",
+    "recue": {
+      "titre": "Demande reçue.",
+      "texte": "On prépare le devis de votre équipe et on vous l'envoie à {email}."
+    },
+    "encore": "Préparer une autre commande",
+    "erreur": {
+      "titre": "La demande n'est pas partie.",
+      "texte": "Réessayez, ou écrivez-nous directement.",
+      "reessayer": "Réessayer"
+    }
+  },
+  "message": {
+    "entete": "Commande d'équipe : {produit} ({ref}).",
+    "pieces": "{n} pièce(s), saisie {saisie}. Livraison : {livraison}.",
+    "repartition": "Répartition : {liste}.",
+    "liste": "Liste :",
+    "tropLongue": "Liste nominative de {n} personnes, trop longue pour ce message : nous vous la demanderons.",
+    "precisions": "Précisions :"
+  }
+}

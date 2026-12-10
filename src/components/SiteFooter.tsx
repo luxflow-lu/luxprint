@@ -12,7 +12,7 @@ import { Nouveautes } from "./Nouveautes";
 export function SiteFooter() {
   const { pied } = site;
   return (
-    <Footer className="lf-night lfx-footer" data-lf-section="Footer" aria-labelledby="pied-titre">
+    <Footer contained className="lf-night lfx-footer" data-lf-section="Footer" aria-labelledby="pied-titre">
       {/* Les colonnes de la banque sont des h3 : ce h2 masqué les rattache au plan de chaque page. */}
       <h2 id="pied-titre" className="sr-only">{pied.titre}</h2>
       <Footer.Top>

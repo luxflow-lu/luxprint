@@ -67,7 +67,7 @@ export function ListeCatalogue() {
         <aside aria-labelledby="filtres-titre" className="lfx-filtres">
           <div className="lfx-filtres-tete">
             <h2 id="filtres-titre" className="lfx-filtres-titre">{c.filtres.titre}</h2>
-            {(actifs.length > 0 || recherche) && <button type="button" className="lfx-lien lfx-lien-bouton" onClick={toutEffacer}>{c.filtres.effacer}</button>}
+            {(actifs.length > 0 || recherche) && <Button variant="link" size="sm" className="lfx-lien-bouton" onClick={toutEffacer}>{c.filtres.effacer}</Button>}
           </div>
           {(["type", "impression", "marque"] as Famille[]).map((f) => (
             <fieldset key={f} className="lfx-famille">
@@ -85,7 +85,7 @@ export function ListeCatalogue() {
           <div className="lfx-catalogue-barre">
             <span aria-live="polite" className="lfx-catalogue-compte">{remplir(n > 1 ? c.compte.plusieurs : c.compte.un, { n })}</span>
             <Field label={c.tri.libelle} className="lfx-tri">
-              <Select className="select__control" value={tri} onChange={(e) => setTri(e.target.value)}>
+              <Select control value={tri} onChange={(e) => setTri(e.target.value)}>
                 {c.tri.options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
               </Select>
             </Field>
@@ -93,9 +93,9 @@ export function ListeCatalogue() {
           {actifs.length > 0 && (
             <div role="group" aria-label={c.filtres.actifs} className="lfx-actifs">
               {actifs.map(({ f, v }) => (
-                <button key={f + v} type="button" className="lfx-actif" aria-label={remplir(c.filtres.retirer, { label: libelle(f, v) })} onClick={() => basculer(f, v)}>
+                <Button key={f + v} variant="link" size="sm" className="lfx-actif" aria-label={remplir(c.filtres.retirer, { label: libelle(f, v) })} onClick={() => basculer(f, v)}>
                   <Badge>{libelle(f, v)}<Croix className="icon-xs" /></Badge>
-                </button>
+                </Button>
               ))}
             </div>
           )}

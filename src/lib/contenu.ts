@@ -13,6 +13,7 @@ import contactJson from "@contenu/contact.json";
 import legalJson from "@contenu/legal.json";
 import introuvableJson from "@contenu/introuvable.json";
 import courrielsJson from "@contenu/courriels.json";
+import equipeJson from "@contenu/equipe.json";
 
 export interface Lien { label: string; href: string }
 /** Les formes que sait dessiner `VisuelProduit` (composant Visuel produit de la maquette). */
@@ -56,6 +57,7 @@ export const contact = contactJson;
 export const legal = legalJson;
 export const introuvable = introuvableJson;
 export const courriels = courrielsJson;
+export const equipe = equipeJson;
 
 /** « 34,90 € » : le format des prix de la maquette. */
 export const euros = (n: number) => `${n.toFixed(2).replace(".", ",")} €`;

@@ -28,10 +28,21 @@ style en ligne hors variables `--x`.
 Contact, devis et nouveautés passent par `@luxflow/contacts` (`src/app/api/demande/route.ts`).
 Variables : voir `.env.example`. Sans elles, les formulaires affichent l'état d'erreur, jamais un faux « reçu ».
 
+## Commerce (lot 2, en cours)
+
+Contract : `luxflow/reports/site-006-luxprint/LUXPRINT_CONTRACT_LOT2.md`.
+
+- `src/lib/printful/` : le client Printful, porté de MUZIMERCH par recopie (jamais `@avnir/*`). `PRINTFUL_MODE=mock` par défaut.
+- `src/lib/commerce/` : prix en centimes, commande d'équipe (liste, import, paliers, lien de collecte), message de devis.
+- `supabase/migrations/0002_commerce.sql` : le schéma, non appliqué tant que le projet Supabase n'existe pas. La 0001 vient de `@luxflow/contacts`.
+- `/equipe` : la commande d'équipe ; elle part en demande de devis (origine `equipe`) tant que le paiement n'existe pas.
+
 ## Commandes
 
 ```bash
 npm install
 npm run dev      # http://localhost:3170
-npm run verify   # lint, types, build, gate du standard LuxFlow
+npm run verify   # lint, types, tests, épreuve du schéma, build, gate du standard LuxFlow
+npm test         # vitest : client Printful et domaine du commerce
+npm run eprouver:schema  # applique les migrations sur un Postgres en mémoire (PGlite) et vérifie chaque garde-fou
 ```

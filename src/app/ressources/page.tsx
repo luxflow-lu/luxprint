@@ -18,8 +18,7 @@ export default function Ressources() {
         <EntetePage titre={r.titre} texte={r.texte} />
         <div className="lfx-doc">
           <div className="lfx-doc-sommaire">
-            <p className="lfx-sommaire-titre" aria-hidden="true">{r.sommaire}</p>
-            <TableOfContents title="" aria-label={r.sommaire} items={r.parties} />
+            <TableOfContents title={r.sommaire} titleAs="p" aria-label={r.sommaire} items={r.parties} />
           </div>
           <div className="lfx-doc-corps">
             <section id="fichier" className="lfx-ancre lfx-doc-partie" aria-labelledby="fichier-titre">

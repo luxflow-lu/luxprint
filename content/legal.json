@@ -41,7 +41,7 @@
       "description": "Les cookies utilisés par le site LuxPrint.",
       "sections": [
         { "h": "Ce qu'est un cookie", "p": ["Un petit fichier déposé sur votre appareil pour mémoriser des informations."] },
-        { "h": "Ceux qu'on utilise", "p": ["Aucun cookie de mesure d'audience ni de publicité. Le site ne dépose que ce qui est strictement nécessaire à son fonctionnement ; c'est pourquoi il ne vous demande pas votre accord."] },
+        { "h": "Ceux qu'on utilise", "p": ["Aucun cookie de mesure d'audience ni de publicité. Le site ne dépose que ce qui est strictement nécessaire à son fonctionnement ; c'est pourquoi il ne vous demande pas votre accord.", "La fréquentation est mesurée par Vercel Web Analytics, sans cookie : les pages vues sont comptées de façon anonyme, sans vous suivre d'un site à l'autre."] },
         { "h": "Si cela change", "p": ["Si une mesure d'audience avec cookies est ajoutée, un bandeau vous demandera votre accord avant tout dépôt, et cette page en donnera la liste et les durées."] }
       ]
     }

@@ -52,7 +52,7 @@ export default function FicheProduit({ params }: { params: { slug: string } }) {
       </Card>
       <Flex wrap gap="sm">
         <Button href={devis} size="lg">{fiche.actions.devis}</Button>
-        <Button href="/catalogue#devis" size="lg" variant="outline">{fiche.actions.equipe}</Button>
+        <Button href={`/equipe?produit=${p.slug}`} size="lg" variant="outline">{fiche.actions.equipe}</Button>
       </Flex>
       <ul className="lfx-liste-nue lfx-reperes">
         {fiche.reperes.map((r) => <li key={r.libelle}><strong>{r.valeur}</strong><span>{r.libelle}</span></li>)}

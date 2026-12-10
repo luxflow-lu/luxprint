@@ -284,8 +284,8 @@
     "texte": "Tenues de staff, goodies d'événement, kits d'arrivée : envoyez votre logo une fois, indiquez les tailles par personne, on livre tout au même endroit, avec une seule facture.",
     "actions": [
       {
-        "label": "Demander un devis d'équipe",
-        "href": "/catalogue#devis"
+        "label": "Préparer une commande d'équipe",
+        "href": "/equipe"
       },
       {
         "label": "Nous écrire",

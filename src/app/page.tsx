@@ -1,12 +1,13 @@
 /**
  * Accueil (maquette : 1 · Accueil entreprises). Composé avec la banque : `Section` (portée sombre,
  * lueur), `Container`, `Heading`, `Text`, `Button`, `Stats`, `SectionHeader`, `Card`, `Steps`,
- * `Grid`, `StatusBadge`, `Faq`. Les écrans des lots 2 et 3 (studio, boutique, commande d'équipe) ne
+ * `Grid`, `StatusBadge`, et `FaqSection` de @luxflow/sections. Les écrans des lots 2 et 3 (studio, boutique, commande d'équipe) ne
  * sont pas atteints : leurs boutons mènent à une demande (Contract SITE-006 § 5).
  */
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Button, Card, Container, Faq, Flex, Grid, Heading, Section, SectionHeader, Stack, Stats, StatusBadge, Steps, Text } from "@luxflow/ui";
+import { Button, Card, Container, Flex, Grid, Heading, Section, SectionHeader, Stack, Stats, StatusBadge, Steps, Table, Text } from "@luxflow/ui";
+import { FaqSection } from "@luxflow/sections";
 import { accueil, faq, produitParSlug, type Forme, type Produit } from "@/lib/contenu";
 import { ApercuHero } from "@/components/ApercuHero";
 import { CarteProduit } from "@/components/CarteProduit";
@@ -108,7 +109,7 @@ export default function Accueil() {
       <Section size="lg" data-lf-section="HowItWorks">
         <Container size="xl">
           <SectionHeader align="left" title={etapes.titre} subtitle={etapes.texte} />
-          <Steps items={etapes.items} direction="horizontal" stepHeadingLevel={3} className="lfx-etapes" />
+          <Steps items={etapes.items} direction="horizontal" variant="cards" stepHeadingLevel={3} className="lfx-etapes" />
         </Container>
       </Section>
 
@@ -123,7 +124,7 @@ export default function Accueil() {
       </Section>
 
       {/* Techniques */}
-      <Section size="lg" id="techniques" className="lfx-ancre" data-lf-section="Techniques">
+      <Section size="lg" id="techniques" surface={1} className="lfx-ancre lfx-bordee" data-lf-section="Techniques">
         <Container size="xl">
           <SectionHeader align="left" title={techniques.titre} subtitle={techniques.texte} actions={<Button href={techniques.lien.href} variant="outline">{techniques.lien.label}</Button>} className="lfx-entete-actions" />
           <Grid cols={3} colsMd={1} gap="lg">
@@ -139,7 +140,7 @@ export default function Accueil() {
       </Section>
 
       {/* Commandes d'équipe */}
-      <Section size="lg" surface={1} className="lfx-bordee" data-lf-section="Teams" aria-labelledby="equipe-titre">
+      <Section size="lg" data-lf-section="Teams" aria-labelledby="equipe-titre">
         <Container size="xl">
           <div className="lfx-duo">
             <Stack gap="lg" align="start">
@@ -155,25 +156,27 @@ export default function Accueil() {
                 <span className="lfx-carte-titre">{equipe.exemple.titre}</span>
                 <StatusBadge status="reussi" label={equipe.exemple.statut} />
               </span>
-              <table className="lfx-equipe-table">
-                <thead><tr>{equipe.exemple.colonnes.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-                <tbody>{equipe.exemple.lignes.map((l) => <tr key={l[0]}>{l.map((v, k) => (k === 0 ? <th key={k} scope="row">{v}</th> : <td key={k}>{v}</td>))}</tr>)}</tbody>
-                <tfoot><tr><th scope="row" colSpan={2}>{equipe.exemple.total[0]}</th><td>{equipe.exemple.total[1]}</td></tr></tfoot>
-              </table>
+              <Table
+                variant="plain"
+                className="lfx-equipe-table"
+                rowHeader="c0"
+                columns={equipe.exemple.colonnes.map((c, k, tout) => ({ key: `c${k}`, title: c, align: k === tout.length - 1 ? "right" as const : undefined }))}
+                data={equipe.exemple.lignes.map((l) => ({ id: l[0], ...Object.fromEntries(l.map((v, k) => [`c${k}`, v])) }))}
+                footer={<tr><th scope="row" colSpan={2} className="table-td table-row-header">{equipe.exemple.total[0]}</th><td className="table-td table-cell--right">{equipe.exemple.total[1]}</td></tr>}
+              />
             </Card>
           </div>
         </Container>
       </Section>
 
-      {/* FAQ (extrait) */}
-      <Section size="lg" data-lf-section="FAQ">
-        <Container size="md">
-          <Stack gap="lg" align="start">
-            <Faq title={accueil.faq.titre} items={questions} defaultOpen={[0]} className="lfx-faq" />
-            <Button href={accueil.faq.lien.href} variant="outline">{accueil.faq.lien.label}</Button>
-          </Stack>
-        </Container>
-      </Section>
+      {/* FAQ (extrait) : `FaqSection` de @luxflow/sections, avec son lien vers toutes les questions. */}
+      <FaqSection
+        title={accueil.faq.titre}
+        items={questions.map((x) => ({ question: x.q, answer: x.a }))}
+        defaultOpen={[0]}
+        cta={{ label: accueil.faq.lien.label, href: accueil.faq.lien.href, variant: "outline" }}
+        className="lfx-faq-accueil"
+      />
 
       {/* Appel final */}
       <Section size="lg" className="lf-night lfx-lueur-haut" data-lf-section="CTA" aria-labelledby="fin-titre">

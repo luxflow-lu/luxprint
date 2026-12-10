@@ -1,7 +1,7 @@
 /* LuxPrint — theme.css : surcharges du contrat --lf-* seulement (+ extensions --lfx-* déclarées).
  * Repris de la feuille de la maquette « LuxPrint — Maquette fonctionnelle » (06/12/2026).
  * Couleur de marque : l'orange du logo, #ff9d00. Texte sombre posé dessus (9,3:1) ; JAMAIS de blanc
- * sur l'orange (2,1:1). Texte orange sur fond clair : --lfx-brand-ink (4,7:1).
+ * sur l'orange (2,1:1). Texte orange sur fond clair : --lfx-brand-ink (5,4:1 sur blanc, 4,9:1 sur --lfx-brand-soft).
  * Deux portées : :root / .lf-root = clair · .lf-night = sombre (en-tête, hero, sections sombres, pied).
  * Les jetons de composant qui lisent une couleur de portée sont re-déclarés dans CHAQUE portée.
  */
@@ -47,7 +47,7 @@
 
   /* Extensions LuxPrint (hors contrat, déclarées dans INVENTAIRE_BANQUE.md) */
   --lfx-brand: #ff9d00;
-  --lfx-brand-ink: #b35c00;
+  --lfx-brand-ink: #a65500; /* maquette : #b35c00, 4,3:1 seulement sur --lfx-brand-soft (axe, 07/12) */
   --lfx-brand-soft: #fff3df;
   --lfx-glow-rgb: 255, 157, 0;
   --lfx-control-border: #8f97a5;
@@ -100,7 +100,19 @@
   --lf-accordion-trigger-weight: var(--lf-font-semibold);
   --lf-accordion-body-size: var(--lf-text-body);
   --lf-accordion-body-padding: 0 0 1.25rem;
-  --lf-footer-padding-x: 0;
+  /* En-têtes de section : alignés sur le conteneur, sans retrait (maquette) */
+  --lf-section-header-padding-x: 0;
+  /* Sections : la marge latérale est celle du conteneur, comme l'en-tête et le pied (sinon +16 px) */
+  --lf-section-padding-x: 0;
+  /* Liste déroulante : survol sombre, comme les champs (maquette) */
+  --lf-select-hover-border-color: var(--lf-titles);
+  --lf-select-focus-color: var(--lf-ring);
+  --lf-select-min-height: 2.75rem;
+  --lf-select-bg: var(--lf-bg);
+  --lf-select-color: var(--lf-titles);
+  --lf-select-border-color: var(--lfx-control-border);
+  --lf-select-radius: var(--lf-input-radius, var(--lf-radius-md));
+  --lf-select-font-size: var(--lf-text-small);
   --lf-footer-title-size: var(--lf-text-small);
   --lf-footer-link-weight: var(--lf-font-normal);
   --lf-skip-link-bg: var(--lf-accent);
@@ -128,6 +140,9 @@
 }
 
 .lf-night {
+  /* Verre de la maquette (.lfx-glass) : fond presque transparent et arête blanche, en portée sombre */
+  --lf-glass-bg: rgba(255, 255, 255, 0.03);
+  --lf-glass-edge: rgba(255, 255, 255, 0.12);
   color-scheme: dark;
   --lf-foreground: var(--lf-text);
   --lf-muted-foreground: var(--lf-muted);

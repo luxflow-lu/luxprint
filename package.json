@@ -9,19 +9,23 @@
     "lint": "eslint src --ext .ts,.tsx --max-warnings 0",
     "typecheck": "tsc --noEmit",
     "gate": "luxflow-gate-site",
-    "verify": "npm run lint && npm run typecheck && npm run build && npm run gate"
+    "verify": "npm run lint && npm run typecheck && npm test && npm run eprouver:schema && npm run build && npm run gate",
+    "test": "vitest run",
+    "eprouver:schema": "node supabase/eprouver-schema.mjs"
   },
   "dependencies": {
     "@luxflow/contacts": "0.2.0",
     "@luxflow/email": "0.1.0",
-    "@luxflow/sections": "1.2.0",
-    "@luxflow/tokens": "1.3.0",
-    "@luxflow/ui": "1.4.0",
+    "@luxflow/sections": "1.5.0",
+    "@luxflow/tokens": "1.6.0",
+    "@luxflow/ui": "1.7.0",
+    "@vercel/analytics": "^2.0.1",
     "next": "14.2.35",
     "react": "18.3.1",
     "react-dom": "18.3.1"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2",
     "@luxflow/eslint-config": "1.0.0",
     "@luxflow/gate-site": "0.1.0",
     "@next/eslint-plugin-next": "^14.2.35",
@@ -34,7 +38,8 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^4.6.2",
     "playwright-core": "1.61.1",
-    "typescript": "^5.0.0"
+    "typescript": "^5.0.0",
+    "vitest": "^1.6.1"
   },
   "luxflow": {
     "templateId": "next-ecommerce-stripe-checkout",

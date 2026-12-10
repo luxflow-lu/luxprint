@@ -6,7 +6,7 @@
  * ne conviennent pas : un thème filtre une seule liste, il n'ouvre pas un panneau distinct.
  */
 import { useState } from "react";
-import { Accordion, AccordionItem, Button, Card, Container, EmptyState, Heading, SearchInput, Section, Text } from "@luxflow/ui";
+import { Accordion, AccordionItem, Button, Card, Container, EmptyState, Heading, SearchInput, Section, Text, ToggleButton } from "@luxflow/ui";
 import { faq, remplir } from "@/lib/contenu";
 import { Loupe } from "./Pictos";
 
@@ -30,9 +30,7 @@ export function ListeFaq() {
       </Section>
       <Section size="md" data-lf-section="FAQ" aria-label={faq.reponsesAria}>
         <Container size="md">
-          <div role="group" aria-label={faq.themesAria} className="lfx-puces">
-            {faq.themes.map((t) => <button key={t.id} type="button" className="lfx-puce" aria-pressed={theme === t.id} onClick={() => setTheme(t.id)}>{t.label}</button>)}
-          </div>
+          <ToggleButton label={faq.themesAria} value={theme} onChange={setTheme} className="lfx-puces" options={faq.themes.map((t) => ({ value: t.id, label: t.label }))} />
           <p aria-live="polite" className="lfx-catalogue-compte lfx-faq-compte">{remplir(n > 1 ? faq.compte.plusieurs : faq.compte.un, { n })}</p>
           {n === 0 ? (
             <EmptyState role="status" variant="dashed" titleAs="h2" title={faq.vide.titre} description={faq.vide.texte} action={<Button href={faq.vide.action.href} variant="outline">{faq.vide.action.label}</Button>} />

@@ -3,6 +3,7 @@ import { Inter, Inter_Tight } from "next/font/google";
 /* Les feuilles, dans l'ordre : voir src/styles/index.css, et pourquoi pas ici. */
 import "../styles/index.css";
 import { SkipLink } from "@luxflow/ui";
+import { Analytics } from "@vercel/analytics/next";
 import { site, ui } from "@/lib/contenu";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -26,6 +27,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main id="contenu" tabIndex={-1}>{children}</main>
         <SiteFooter />
+        {/* Mesure d'audience Vercel : sans cookie, pages vues anonymes (voir /cookies). */}
+        <Analytics />
       </body>
     </html>
   );

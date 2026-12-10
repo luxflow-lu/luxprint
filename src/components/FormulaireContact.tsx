@@ -58,7 +58,7 @@ export function FormulaireContact() {
         <div className="lfx-form-ligne">
           <Field label={c.champs.entreprise}><Input type="text" autoComplete="organization" value={f.entreprise} onChange={set("entreprise")} /></Field>
           <Field label={c.champs.sujet} required error={montrer("sujet")}>
-            <Select className="select__control" value={f.sujet} onChange={set("sujet")}>
+            <Select control value={f.sujet} onChange={set("sujet")}>
               <option value="">{c.champs.sujetVide}</option>
               {c.sujets.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
             </Select>

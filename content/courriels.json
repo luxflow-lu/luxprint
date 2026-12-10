@@ -3,13 +3,14 @@
   "origines": {
     "contact": "Message",
     "devis": "Demande de devis",
+    "equipe": "Commande d'équipe",
     "nouveautes": "Inscription aux nouveautés"
   },
   "notification": {
     "titre": "LuxPrint · {origine} — {qui}",
     "apercu": "{origine} de {nom}",
     "contactConnu": "Ce contact avait déjà écrit.",
-    "champs": { "origine": "Formulaire", "nom": "Nom", "email": "E-mail", "entreprise": "Entreprise", "sujet": "Sujet", "produit": "Produit" },
+    "champs": { "origine": "Formulaire", "nom": "Nom", "email": "E-mail", "entreprise": "Entreprise", "sujet": "Sujet", "produit": "Produit", "pieces": "Pièces", "livraison": "Livraison" },
     "message": "Message"
   },
   "accuse": {

@@ -4,6 +4,7 @@
  * (ou la confirmation d'inscription) à la personne qui a écrit. Même chaîne que luxflow.lu.
  *
  * Origines : `contact` (/contact), `devis` (bloc « Une commande en volume ? » du catalogue),
+ * `equipe` (commande d'équipe de /equipe, partie en demande de devis tant que le paiement n'existe pas),
  * `nouveautes` (inscription du pied de page : l'adresse seule, le message n'est pas demandé).
  *
  * Variables d'environnement (serveur seulement, voir .env.example) :
@@ -32,6 +33,8 @@ function recapitulatif(d: Demande): [string, string][] {
   if (d.entreprise) l.push([n.champs.entreprise, d.entreprise]);
   if (d.details.sujet) l.push([n.champs.sujet, libelleSujet(texte(d.details.sujet))]);
   if (d.details.produit) l.push([n.champs.produit, texte(d.details.produit)]);
+  if (d.details.pieces) l.push([n.champs.pieces, texte(d.details.pieces)]);
+  if (d.details.livraison) l.push([n.champs.livraison, texte(d.details.livraison)]);
   return l;
 }
 
@@ -41,7 +44,7 @@ const envoyer = creerEnvoi({
 });
 
 export const POST = creerRouteDemande({
-  origines: { contact: { messageObligatoire: true }, devis: { messageObligatoire: true }, nouveautes: {} },
+  origines: { contact: { messageObligatoire: true }, devis: { messageObligatoire: true }, equipe: { messageObligatoire: true }, nouveautes: {} },
   depot: creerDepot({ url: process.env.SUPABASE_URL, cleService: process.env.SUPABASE_SERVICE_ROLE_KEY }),
   hotes: HOTES,
   async notifier(d, enregistree) {
